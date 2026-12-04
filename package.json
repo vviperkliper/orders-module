@@ -1,0 +1,37 @@
+{
+  "name": "fena-orders",
+  "private": true,
+  "description": "Fena full-stack assessment: Orders module (NestJS + React monorepo)",
+  "type": "module",
+  "packageManager": "pnpm@10.10.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "infra:up": "docker compose up -d --wait",
+    "infra:down": "docker compose down",
+    "infra:reset": "docker compose down -v",
+    "db:migrate": "pnpm --filter @fena/server db:migrate",
+    "db:deploy": "pnpm --filter @fena/server db:deploy",
+    "db:seed": "pnpm --filter @fena/server db:seed",
+    "db:reset": "pnpm --filter @fena/server db:reset",
+    "bootstrap": "pnpm infra:up && pnpm db:deploy && pnpm db:seed",
+    "build:shared": "pnpm --filter @fena/shared build",
+    "build:server": "pnpm --filter @fena/server build",
+    "dev": "pnpm build:shared && pnpm build:server && concurrently -k -n shared,tsc,api,worker,web -c gray,gray,blue,magenta,green \"pnpm --filter @fena/shared dev\" \"pnpm --filter @fena/server dev:build\" \"pnpm --filter @fena/server dev:api\" \"pnpm --filter @fena/server dev:worker\" \"pnpm --filter @fena/web dev\"",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "oxlint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "pnpm -r test",
+    "test:int": "pnpm --filter @fena/server test:int",
+    "test:e2e": "pnpm --filter @fena/e2e test:e2e"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.94.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3"
+  }
+}
