@@ -1,0 +1,196 @@
+{
+  "customers": [
+    {
+      "id": "cus_alice",
+      "name": "Alice Carter",
+      "email": "alice@example.com",
+      "deliveryCountry": "GB",
+      "orderCurrency": "GBP",
+      "completedOrdersCount": 4,
+      "abandonedOrdersCount": 1,
+      "discountCoupons": [
+        { "code": "WELCOME10", "expired": false, "discountPercentage": 10, "category": null },
+        {
+          "code": "FURNITURE15",
+          "expired": false,
+          "discountPercentage": 15,
+          "category": "furniture"
+        },
+        { "code": "BLACKFRIDAY50", "expired": true, "discountPercentage": 50, "category": null }
+      ]
+    },
+    {
+      "id": "cus_sean",
+      "name": "Seán Murphy",
+      "email": "sean@example.ie",
+      "deliveryCountry": "IE",
+      "orderCurrency": "EUR",
+      "completedOrdersCount": 2,
+      "abandonedOrdersCount": 0,
+      "discountCoupons": [
+        {
+          "code": "ELECTRO20",
+          "expired": false,
+          "discountPercentage": 20,
+          "category": "electronics"
+        }
+      ]
+    },
+    {
+      "id": "cus_bob",
+      "name": "Bob Turner",
+      "email": "bob@example.com",
+      "deliveryCountry": "GB",
+      "orderCurrency": "GBP",
+      "completedOrdersCount": 0,
+      "abandonedOrdersCount": 0,
+      "discountCoupons": []
+    },
+    {
+      "id": "cus_niamh",
+      "name": "Niamh Byrne",
+      "email": "niamh@example.ie",
+      "deliveryCountry": "IE",
+      "orderCurrency": "EUR",
+      "completedOrdersCount": 1,
+      "abandonedOrdersCount": 3,
+      "discountCoupons": [
+        { "code": "SPRING10", "expired": true, "discountPercentage": 10, "category": null }
+      ]
+    },
+    {
+      "id": "cus_max",
+      "name": "Max Fielding",
+      "email": "max@example.com",
+      "deliveryCountry": "GB",
+      "orderCurrency": "GBP",
+      "completedOrdersCount": 12,
+      "abandonedOrdersCount": 0,
+      "discountCoupons": [
+        { "code": "STAFF100", "expired": false, "discountPercentage": 100, "category": null }
+      ]
+    },
+    {
+      "id": "cus_eva",
+      "name": "Eva Novak",
+      "email": "eva@example.com",
+      "deliveryCountry": "GB",
+      "orderCurrency": "EUR",
+      "completedOrdersCount": 0,
+      "abandonedOrdersCount": 0,
+      "discountCoupons": [
+        { "code": "LOYAL5", "expired": false, "discountPercentage": 5, "category": null }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prd_oak_desk",
+      "name": "Oak Writing Desk",
+      "shortDescription": "Solid oak desk with two drawers, 120 × 60 cm.",
+      "inStock": 12,
+      "allowSellingWhenOutOfStock": false,
+      "category": "furniture",
+      "priceList": { "gbpMinor": 24900, "eurMinor": 28900 }
+    },
+    {
+      "id": "prd_ergo_chair",
+      "name": "Ergonomic Office Chair",
+      "shortDescription": "Adjustable lumbar support, breathable mesh back.",
+      "inStock": 8,
+      "allowSellingWhenOutOfStock": false,
+      "category": "furniture",
+      "priceList": { "gbpMinor": 18999, "eurMinor": 21999 }
+    },
+    {
+      "id": "prd_walnut_bookshelf",
+      "name": "Walnut Bookshelf",
+      "shortDescription": "Five-shelf bookcase. Made to order: ships in 3–4 weeks.",
+      "inStock": 0,
+      "allowSellingWhenOutOfStock": true,
+      "category": "furniture",
+      "priceList": { "gbpMinor": 15900, "eurMinor": 18500 }
+    },
+    {
+      "id": "prd_three_seat_sofa",
+      "name": "Three-Seat Sofa",
+      "shortDescription": "Linen upholstery, feather cushions. Currently sold out.",
+      "inStock": 0,
+      "allowSellingWhenOutOfStock": false,
+      "category": "furniture",
+      "priceList": { "gbpMinor": 89900, "eurMinor": 104900 }
+    },
+    {
+      "id": "prd_arc_lamp",
+      "name": "Arc Floor Lamp",
+      "shortDescription": "Brushed steel arc lamp with linen shade.",
+      "inStock": 25,
+      "allowSellingWhenOutOfStock": false,
+      "category": null,
+      "priceList": { "gbpMinor": 7999, "eurMinor": 9299 }
+    },
+    {
+      "id": "prd_nc_headphones",
+      "name": "Noise-Cancelling Headphones",
+      "shortDescription": "Over-ear, 30h battery, active noise cancelling.",
+      "inStock": 30,
+      "allowSellingWhenOutOfStock": false,
+      "category": "electronics",
+      "priceList": { "gbpMinor": 27999, "eurMinor": 32499 }
+    },
+    {
+      "id": "prd_4k_monitor",
+      "name": "27\" 4K Monitor",
+      "shortDescription": "IPS panel, USB-C 90W. Last unit in stock.",
+      "inStock": 1,
+      "allowSellingWhenOutOfStock": false,
+      "category": "electronics",
+      "priceList": { "gbpMinor": 34999, "eurMinor": 39999 }
+    },
+    {
+      "id": "prd_mech_keyboard",
+      "name": "Mechanical Keyboard",
+      "shortDescription": "Hot-swappable switches, aluminium case.",
+      "inStock": 40,
+      "allowSellingWhenOutOfStock": false,
+      "category": "electronics",
+      "priceList": { "gbpMinor": 8999, "eurMinor": 10499 }
+    },
+    {
+      "id": "prd_usbc_cable",
+      "name": "USB-C Cable 2 m",
+      "shortDescription": "Braided, 100W power delivery.",
+      "inStock": 200,
+      "allowSellingWhenOutOfStock": false,
+      "category": "electronics",
+      "priceList": { "gbpMinor": 1999, "eurMinor": 2299 }
+    },
+    {
+      "id": "prd_smart_kettle_uk",
+      "name": "Smart Kettle (UK plug)",
+      "shortDescription": "1.7 L, app-controlled temperature. UK market only.",
+      "inStock": 15,
+      "allowSellingWhenOutOfStock": false,
+      "category": "electronics",
+      "priceList": { "gbpMinor": 4999 }
+    },
+    {
+      "id": "prd_wool_rug_eu",
+      "name": "Wool Rug",
+      "shortDescription": "Hand-woven, 160 × 230 cm. Sold in EUR only.",
+      "inStock": 6,
+      "allowSellingWhenOutOfStock": false,
+      "category": null,
+      "priceList": { "eurMinor": 12900 }
+    },
+    {
+      "id": "prd_ceramic_mug",
+      "name": "Ceramic Mug",
+      "shortDescription": "Stoneware, 350 ml.",
+      "inStock": 100,
+      "allowSellingWhenOutOfStock": false,
+      "category": null,
+      "priceList": { "gbpMinor": 999, "eurMinor": 1199 }
+    }
+  ]
+}
