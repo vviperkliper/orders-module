@@ -1,0 +1,16 @@
+{
+  "name": "@fena/e2e",
+  "version": "0.0.1",
+  "private": true,
+  "description": "End-to-end browser tests against the full local stack (api + worker + web)",
+  "type": "module",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "typescript": "~6.0.3"
+  }
+}
