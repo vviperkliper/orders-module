@@ -2,7 +2,7 @@
 
 Full-stack assessment: an **Orders module** for an e-commerce app. Customers browse products, place orders with coupons (VAT for GB / IE), pay (simulated), get a confirmation email and can request a full refund. Unpaid orders expire after 10 minutes on their own.
 
-**Repository:** _<GitHub link to be added on submission>_
+**Repository:** https://github.com/vviperkliper/orders-module
 
 **Stack:** NestJS (API + background worker), PostgreSQL, Redis / BullMQ, React (Vite, TanStack Query), TypeScript end to end, pnpm monorepo.
 
